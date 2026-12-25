@@ -1,0 +1,20 @@
+.env*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# What the tool remembers, contact lists and your own campaigns. Only the example is shared.
+*.db
+*.db-*
+*.sqlite*
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.numbers
+campaign.toml
+!/example/campaign.toml
+!/example/people.csv

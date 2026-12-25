@@ -1,0 +1,20 @@
+# An example to copy. Change every word, and only say what's true.
+# {business} becomes the name from people.csv, and {note} becomes that person's note.
+title = "Example"
+timezone = "Europe/London"   # where the readers are
+subject = "a question about {business}"
+
+body = """
+Hi,
+
+{note}
+
+Who looks after the website at {business}? I found two small things on it that may be costing you bookings, and I'm happy to send them over for nothing.
+"""
+
+# Sent once, 4 days later, only if there's no answer. Leave it empty for none.
+follow = """
+Hi,
+
+Did my note reach the right person? I can send the two things over in one short email.
+"""
